@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+venv/
+venv-*/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+
+# Système
+.DS_Store
+Thumbs.db
+*~
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Données locales et datasets générés
+data/datasets/bayelemabaga/images/
+data/datasets/bayelemabaga/metadata/
+data/datasets/synthetic/
+
+# Modèles entraînés (publication séparée sur Hugging Face)
+models/**/*.pdparams
+models/**/*.pdopt
+
+# Résultats générés
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.log
+
+# Conserver les résultats utiles
+!outputs/training_history.csv
+
+# Images générées dans les sous-dossiers de outputs
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+
+# Résultats de test et étiquettes des échantillons locaux
+outputs/test_predictions.csv
+outputs/samples/labels.csv
