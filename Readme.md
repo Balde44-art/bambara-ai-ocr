@@ -115,8 +115,8 @@ bambara-ai-ocr/
 │   ├── model.py
 │   ├── train.py
 │   ├── train_cpu_backup.py
-│   ├── predict.py
-│   ├── evaluate.py
+│   ├── predict.ipynb
+│   ├── evaluate.ipynb
 │   ├── data_loader.py
 │   ├── generate_bayelemabaga.py
 │   ├── generate_dataset.py
@@ -265,25 +265,11 @@ outputs/training_history.csv
 
 The prediction script requires trained model weights.
 
-After training, run:
-
-```bash
-python app/predict.py path/to/image.png
-```
-
-The script loads the trained CRNN model, processes the input image, and prints the recognized Bambara text.
-
-Run this command from the project root because the current model path is relative to that directory.
+After training, open `app/predict.ipynb` in Jupyter, set `IMAGE_PATH` to the image you want to recognize, and run the cells in order. The notebook loads the trained CRNN model, processes the image, and displays the recognized Bambara text.
 
 ## Evaluation
 
-Evaluate the model on the synthetic test partition:
-
-```bash
-python app/evaluate.py
-```
-
-The evaluation uses Character Error Rate (CER), based on character-level edit distance.
+Open `app/evaluate.ipynb` in Jupyter and run the cells in order to evaluate the model on the test partition. The notebook calculates Character Error Rate (CER), based on character-level edit distance, and saves per-image predictions under `outputs/test_predictions.csv`.
 
 ### Experimental Results
 
